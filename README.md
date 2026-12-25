@@ -141,6 +141,7 @@ See the [Learn-SQL README](./Learn-SQL/README.md#-database-schema) for the compl
 | 50 | [Above the Fold](https://datadriven.io/problems/above_the_fold)| Medium | [Solution](./Solutions/above_the_fold.sql) |
 | 51 | [Active Users With April Transactions](https://datadriven.io/problems/active_users_with_april_transactions)| Medium | [Solution](./Solutions/above_the_fold.sql) |
 | 52 | [Busy Authors](https://datadriven.io/problems/busy_authors)| Medium | [Solution](./Solutions/above_the_fold.sql) |
+| 52 | [While Supplies Last](https://datadriven.io/problems/while_supplies_last)| Medium | [Solution](./Solutions/supplies_last.sql) |
 | 53 | [Above Average Interactions](https://datadriven.io/problems/above_average_interactions)| Hard | [Solution](./Solutions/above_avg_interactions.sql) |
 | 54 | [Campaign Bookend Engagement](https://datadriven.io/problems/campaign_bookend_engagement)| Hard | [Solution](./Solutions/campaign_engagement.sql) |
 | 55 | [Bargains and Budget-Busters](https://datadriven.io/problems/bargains_and_budget_busters)| Hard | [Solution](./Solutions/campaign_engagement.sql) |
