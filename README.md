@@ -29,7 +29,7 @@ SQL-problemsolving/
 │   ├── 20_transactions.sql            # Transactions, ACID compliance, and rollback safety
 │   └── README.md                       # Complete learning guide
 │
-├── Solutions/                          # 🎯 Interview Question Solutions (48 Problems)
+├── Solutions/                          # 🎯 Interview Question Solutions (59 Problems)
 │   └── [Various .sql solution files]
 │
 ├── Resources/                          # 📖 Additional reference materials
@@ -40,7 +40,7 @@ SQL-problemsolving/
 ## Purpose
 
 ✅ **Structured Learning** - 20 progressive modules from beginner to advanced SQL  
-✅ **Interview Preparation** - 49 real interview questions with solutions  
+✅ **Interview Preparation** - 59 real interview questions with solutions  
 ✅ **Skill Development** - Master SQL from basics to optimization techniques  
 ✅ **Reference Material** - Quick access to SQL patterns and best practices  
 ✅ **Hands-On Practice** - Learn concepts then apply them to interview problems  
@@ -139,15 +139,15 @@ See the [Learn-SQL README](./Learn-SQL/README.md#-database-schema) for the compl
 | 48 | [Active Campaigns](https://datadriven.io/problems/active_campaigns)| Medium | [Solution](./Solutions/active_campaigns.sql) |
 | 49 | [The Days That Line Up](https://datadriven.io/problems/the_days_that_line_up)| Medium | [Solution](./Solutions/data_pipes_success.sql) |
 | 50 | [Above the Fold](https://datadriven.io/problems/above_the_fold)| Medium | [Solution](./Solutions/above_the_fold.sql) |
-| 51 | [Active Users With April Transactions](https://datadriven.io/problems/active_users_with_april_transactions)| Medium | [Solution](./Solutions/above_the_fold.sql) |
-| 52 | [Busy Authors](https://datadriven.io/problems/busy_authors)| Medium | [Solution](./Solutions/above_the_fold.sql) |
-| 52 | [While Supplies Last](https://datadriven.io/problems/while_supplies_last)| Medium | [Solution](./Solutions/supplies_last.sql) |
-| 52 | [Between the Spaces](https://datadriven.io/problems/between_the_spaces)| Medium | [Solution](./Solutions/spaces_count.sql) |
-| 53 | [Above Average Interactions](https://datadriven.io/problems/above_average_interactions)| Hard | [Solution](./Solutions/above_avg_interactions.sql) |
-| 54 | [Campaign Bookend Engagement](https://datadriven.io/problems/campaign_bookend_engagement)| Hard | [Solution](./Solutions/campaign_engagement.sql) |
-| 55 | [Bargains and Budget-Busters](https://datadriven.io/problems/bargains_and_budget_busters)| Hard | [Solution](./Solutions/budget_busters.sql) |
-| 56 | [Content Sorted by Duration](https://datadriven.io/problems/content_sorted_by_duration)| Hard | [Solution](./Solutions/content_sorted_by_duration.sql) |
-| 57 | [Verbose by Design](https://datadriven.io/problems/verbose_by_design)| Hard | [Solution](./Solutions/api_endpoints.sql) |
+| 51 | [Active Users With April Transactions](https://datadriven.io/problems/active_users_with_april_transactions)| Medium | [Solution](./Solutions/active_users_in_april.sql) |
+| 52 | [Busy Authors](https://datadriven.io/problems/busy_authors)| Medium | [Solution](./Solutions/busy-authors.sql) |
+| 53 | [While Supplies Last](https://datadriven.io/problems/while_supplies_last)| Medium | [Solution](./Solutions/supplies_last.sql) |
+| 54 | [Between the Spaces](https://datadriven.io/problems/between_the_spaces)| Medium | [Solution](./Solutions/spaces_count.sql) |
+| 55 | [Above Average Interactions](https://datadriven.io/problems/above_average_interactions)| Hard | [Solution](./Solutions/above_avg_interactions.sql) |
+| 56 | [Campaign Bookend Engagement](https://datadriven.io/problems/campaign_bookend_engagement)| Hard | [Solution](./Solutions/campaign_engagement.sql) |
+| 57 | [Bargains and Budget-Busters](https://datadriven.io/problems/bargains_and_budget_busters)| Hard | [Solution](./Solutions/budget_busters.sql) |
+| 58 | [Content Sorted by Duration](https://datadriven.io/problems/content_sorted_by_duration)| Hard | [Solution](./Solutions/content_sorted_by_duration.sql) |
+| 59 | [Verbose by Design](https://datadriven.io/problems/verbose_by_design)| Hard | [Solution](./Solutions/api_endpoints.sql) |
 
 
 ## Progress
@@ -165,7 +165,7 @@ Keep track of completed questions above in the table.
 - **[Modules 09-20: Advanced Topics](./Learn-SQL/)** - Subqueries, CTEs, Views, Temp Tables, Indexes, Maintenance, Partitioning, Query Optimization, Stored Procedures, Triggers, and Transactions
 
 ### Solutions Folder
-- **[48 SQL Solutions](./Solutions/)** - Interview problem solutions with explanations
+- **[59 SQL Solutions](./Solutions/)** - Interview problem solutions with explanations
 
 ## 🎯 Learning Recommendations
 
