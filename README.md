@@ -149,6 +149,7 @@ See the [Learn-SQL README](./Learn-SQL/README.md#-database-schema) for the compl
 | 58 | [Bargains and Budget-Busters](https://datadriven.io/problems/bargains_and_budget_busters)| Hard | [Solution](./Solutions/budget_busters.sql) |
 | 59 | [Content Sorted by Duration](https://datadriven.io/problems/content_sorted_by_duration)| Hard | [Solution](./Solutions/content_sorted_by_duration.sql) |
 | 60 | [Verbose by Design](https://datadriven.io/problems/verbose_by_design)| Hard | [Solution](./Solutions/api_endpoints.sql) |
+| 61 | [Left On](https://datadriven.io/problems/left_on)| Hard | [Solution](./Solutions) |
 
 ## Progress
 
