@@ -144,6 +144,7 @@ See the [Learn-SQL README](./Learn-SQL/README.md#-database-schema) for the compl
 | 53 | [Busy Authors](https://datadriven.io/problems/busy_authors)| Medium | [Solution](./Solutions/busy-authors.sql) |
 | 54 | [While Supplies Last](https://datadriven.io/problems/while_supplies_last)| Medium | [Solution](./Solutions/supplies_last.sql) |
 | 55 | [Between the Spaces](https://datadriven.io/problems/between_the_spaces)| Medium | [Solution](./Solutions/spaces_count.sql) |
+| 55 | [Slow Company](https://datadriven.io/problems/slow_company)| Medium | [Solution](./Solutions/slow_company.sql) |
 | 56 | [Above Average Interactions](https://datadriven.io/problems/above_average_interactions)| Hard | [Solution](./Solutions/above_avg_interactions.sql) |
 | 57 | [Campaign Bookend Engagement](https://datadriven.io/problems/campaign_bookend_engagement)| Hard | [Solution](./Solutions/campaign_engagement.sql) |
 | 58 | [Bargains and Budget-Busters](https://datadriven.io/problems/bargains_and_budget_busters)| Hard | [Solution](./Solutions/budget_busters.sql) |
