@@ -144,13 +144,14 @@ See the [Learn-SQL README](./Learn-SQL/README.md#-database-schema) for the compl
 | 53 | [Busy Authors](https://datadriven.io/problems/busy_authors)| Medium | [Solution](./Solutions/busy-authors.sql) |
 | 54 | [While Supplies Last](https://datadriven.io/problems/while_supplies_last)| Medium | [Solution](./Solutions/supplies_last.sql) |
 | 55 | [Between the Spaces](https://datadriven.io/problems/between_the_spaces)| Medium | [Solution](./Solutions/spaces_count.sql) |
-| 55 | [Slow Company](https://datadriven.io/problems/slow_company)| Medium | [Solution](./Solutions/slow_company.sql) |
-| 56 | [Above Average Interactions](https://datadriven.io/problems/above_average_interactions)| Hard | [Solution](./Solutions/above_avg_interactions.sql) |
-| 57 | [Campaign Bookend Engagement](https://datadriven.io/problems/campaign_bookend_engagement)| Hard | [Solution](./Solutions/campaign_engagement.sql) |
-| 58 | [Bargains and Budget-Busters](https://datadriven.io/problems/bargains_and_budget_busters)| Hard | [Solution](./Solutions/budget_busters.sql) |
-| 59 | [Content Sorted by Duration](https://datadriven.io/problems/content_sorted_by_duration)| Hard | [Solution](./Solutions/content_sorted_by_duration.sql) |
-| 60 | [Verbose by Design](https://datadriven.io/problems/verbose_by_design)| Hard | [Solution](./Solutions/api_endpoints.sql) |
-| 61 | [Left On](https://datadriven.io/problems/left_on)| Hard | [Solution](./Solutions) |
+| 56 | [Slow Company](https://datadriven.io/problems/slow_company)| Medium | [Solution](./Solutions/slow_company.sql) |
+| 57 | [Above Average Interactions](https://datadriven.io/problems/above_average_interactions)| Hard | [Solution](./Solutions/above_avg_interactions.sql) |
+| 58 | [Campaign Bookend Engagement](https://datadriven.io/problems/campaign_bookend_engagement)| Hard | [Solution](./Solutions/campaign_engagement.sql) |
+| 59 | [Bargains and Budget-Busters](https://datadriven.io/problems/bargains_and_budget_busters)| Hard | [Solution](./Solutions/budget_busters.sql) |
+| 60 | [Content Sorted by Duration](https://datadriven.io/problems/content_sorted_by_duration)| Hard | [Solution](./Solutions/content_sorted_by_duration.sql) |
+| 61 | [Verbose by Design](https://datadriven.io/problems/verbose_by_design)| Hard | [Solution](./Solutions/api_endpoints.sql) |
+| 62 | [Left On](https://datadriven.io/problems/left_on)| Hard | [Solution](./Solutions/left_on.sql) |
+| 63 | [Fault Lines](https://datadriven.io/problems/fault_lines)| Hard | [Solution](./Solutions/fault_lines.sql) |
 
 ## Progress
 
