@@ -152,6 +152,7 @@ See the [Learn-SQL README](./Learn-SQL/README.md#-database-schema) for the compl
 | 61 | [Verbose by Design](https://datadriven.io/problems/verbose_by_design)| Hard | [Solution](./Solutions/api_endpoints.sql) |
 | 62 | [Left On](https://datadriven.io/problems/left_on)| Hard | [Solution](./Solutions/left_on.sql) |
 | 63 | [Fault Lines](https://datadriven.io/problems/fault_lines)| Hard | [Solution](./Solutions/fault_lines.sql) |
+| 64 | [Two Sides of the Ledger](https://datadriven.io/problems/two_sides_of_the_ledger)| Hard | [Solution](./Solutions/cloud_analysis_moving_sum.sql) |
 
 ## Progress
 
