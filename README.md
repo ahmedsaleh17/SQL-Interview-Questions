@@ -29,7 +29,7 @@ SQL-problemsolving/
 │   ├── 20_transactions.sql            # Transactions, ACID compliance, and rollback safety
 │   └── README.md                       # Complete learning guide
 │
-├── Solutions/                          # 🎯 Interview Question Solutions (59 Problems)
+├── Solutions/                          # 🎯 Interview Question Solutions (65 Problems)
 │   └── [Various .sql solution files]
 │
 ├── Resources/                          # 📖 Additional reference materials
@@ -40,7 +40,7 @@ SQL-problemsolving/
 ## Purpose
 
 ✅ **Structured Learning** - 20 progressive modules from beginner to advanced SQL  
-✅ **Interview Preparation** - 60 real interview questions with solutions  
+✅ **Interview Preparation** - 65 real interview questions with solutions  
 ✅ **Skill Development** - Master SQL from basics to optimization techniques  
 ✅ **Reference Material** - Quick access to SQL patterns and best practices  
 ✅ **Hands-On Practice** - Learn concepts then apply them to interview problems  
@@ -145,14 +145,15 @@ See the [Learn-SQL README](./Learn-SQL/README.md#-database-schema) for the compl
 | 54 | [While Supplies Last](https://datadriven.io/problems/while_supplies_last)| Medium | [Solution](./Solutions/supplies_last.sql) |
 | 55 | [Between the Spaces](https://datadriven.io/problems/between_the_spaces)| Medium | [Solution](./Solutions/spaces_count.sql) |
 | 56 | [Slow Company](https://datadriven.io/problems/slow_company)| Medium | [Solution](./Solutions/slow_company.sql) |
-| 57 | [Above Average Interactions](https://datadriven.io/problems/above_average_interactions)| Hard | [Solution](./Solutions/above_avg_interactions.sql) |
-| 58 | [Campaign Bookend Engagement](https://datadriven.io/problems/campaign_bookend_engagement)| Hard | [Solution](./Solutions/campaign_engagement.sql) |
-| 59 | [Bargains and Budget-Busters](https://datadriven.io/problems/bargains_and_budget_busters)| Hard | [Solution](./Solutions/budget_busters.sql) |
-| 60 | [Content Sorted by Duration](https://datadriven.io/problems/content_sorted_by_duration)| Hard | [Solution](./Solutions/content_sorted_by_duration.sql) |
-| 61 | [Verbose by Design](https://datadriven.io/problems/verbose_by_design)| Hard | [Solution](./Solutions/api_endpoints.sql) |
-| 62 | [Left On](https://datadriven.io/problems/left_on)| Hard | [Solution](./Solutions/left_on.sql) |
-| 63 | [Fault Lines](https://datadriven.io/problems/fault_lines)| Hard | [Solution](./Solutions/fault_lines.sql) |
-| 64 | [Two Sides of the Ledger](https://datadriven.io/problems/two_sides_of_the_ledger)| Hard | [Solution](./Solutions/cloud_analysis_moving_sum.sql) |
+| 57 | [The Long Afternoon](https://datadriven.io/problems/the_long_afternoon)| Medium | [Solution](./Solutions/api_latency.sql) |
+| 58 | [Above Average Interactions](https://datadriven.io/problems/above_average_interactions)| Hard | [Solution](./Solutions/above_avg_interactions.sql) |
+| 59 | [Campaign Bookend Engagement](https://datadriven.io/problems/campaign_bookend_engagement)| Hard | [Solution](./Solutions/campaign_engagement.sql) |
+| 60 | [Bargains and Budget-Busters](https://datadriven.io/problems/bargains_and_budget_busters)| Hard | [Solution](./Solutions/budget_busters.sql) |
+| 61 | [Content Sorted by Duration](https://datadriven.io/problems/content_sorted_by_duration)| Hard | [Solution](./Solutions/content_sorted_by_duration.sql) |
+| 62 | [Verbose by Design](https://datadriven.io/problems/verbose_by_design)| Hard | [Solution](./Solutions/api_endpoints.sql) |
+| 63 | [Left On](https://datadriven.io/problems/left_on)| Hard | [Solution](./Solutions/left_on.sql) |
+| 64 | [Fault Lines](https://datadriven.io/problems/fault_lines)| Hard | [Solution](./Solutions/fault_lines.sql) |
+| 65 | [Two Sides of the Ledger](https://datadriven.io/problems/two_sides_of_the_ledger)| Hard | [Solution](./Solutions/cloud_analysis_moving_sum.sql) |
 
 ## Progress
 
@@ -169,7 +170,7 @@ Keep track of completed questions above in the table.
 - **[Modules 09-20: Advanced Topics](./Learn-SQL/)** - Subqueries, CTEs, Views, Temp Tables, Indexes, Maintenance, Partitioning, Query Optimization, Stored Procedures, Triggers, and Transactions
 
 ### Solutions Folder
-- **[59 SQL Solutions](./Solutions/)** - Interview problem solutions with explanations
+- **[65 SQL Solutions](./Solutions/)** - Interview problem solutions with explanations
 
 ## 🎯 Learning Recommendations
 
